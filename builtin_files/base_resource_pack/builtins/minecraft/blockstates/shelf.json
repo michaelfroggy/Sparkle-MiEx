@@ -1,0 +1,90 @@
+{
+  "blocks": [
+    "minecraft:acacia_shelf",
+    "minecraft:bamboo_shelf",
+    "minecraft:birch_shelf",
+    "minecraft:cherry_shelf",
+    "minecraft:crimson_shelf",
+    "minecraft:dark_oak_shelf",
+    "minecraft:jungle_shelf",
+    "minecraft:mangrove_shelf",
+    "minecraft:oak_shelf",
+    "minecraft:pale_oak_shelf",
+    "minecraft:poplar_shelf",
+    "minecraft:spruce_shelf",
+    "minecraft:warped_shelf"
+  ],
+  "defaultTexture": "minecraft:block/oak_shelf",
+  "handler": [
+    {
+      "variables": [
+        "kind = thisBlock.name.substring(thisBlock.name.indexOf(':') + 1)",
+        "angle = thisBlock.state.facing == 'east' ? 90 : (thisBlock.state.facing == 'south' ? 180 : (thisBlock.state.facing == 'west' ? 270 : 0))",
+        "side = thisBlock.state.powered == 'true' ? thisBlock.state.side_chain : 'unpowered'",
+        "side = side == null ? 'unconnected' : side",
+        "items = thisBlock.state.Items"
+      ]
+    },
+    {
+      "transform": {
+        "rotate": [
+          0,
+          "angle",
+          0
+        ]
+      },
+      "generators": [
+        {
+          "type": "model",
+          "args": {
+            "model": "'minecraft:block/' + kind"
+          }
+        },
+        {
+          "type": "model",
+          "args": {
+            "model": "'minecraft:block/' + kind + '_' + side"
+          }
+        }
+      ],
+      "children": [
+        {
+          "condition": "items != null",
+          "loopInit": "i = 0",
+          "loopCondition": "i < Dict.length(items)",
+          "loopIncrement": "i = i + 1",
+          "variables": [
+            "stack = items[i]"
+          ],
+          "children": [
+            {
+              "condition": "stack.id != null",
+              "transform": {
+                "translate": [
+                  "5.0 * (1 - stack.Slot)",
+                  "thisBlock.state.align_items_to_bottom == 1 ? -2.0 : 0.0",
+                  4
+                ],
+                "scale": [
+                  0.25,
+                  0.25,
+                  0.25
+                ]
+              },
+              "generators": [
+                {
+                  "type": "item",
+                  "args": {
+                    "id": "stack.id",
+                    "properties": "stack",
+                    "displayContext": "'on_shelf'"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

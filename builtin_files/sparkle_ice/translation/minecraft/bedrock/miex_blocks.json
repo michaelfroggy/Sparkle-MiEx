@@ -1,0 +1,350 @@
+[
+  {
+    "translations": {
+      "minecraft:ice_crystal": [
+        {
+          "name": "minecraft:ice_crystal",
+          "condition": {
+            "minecraft:block_face": "down"
+          },
+          "constants": {
+            "facing": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:ice_crystal",
+          "condition": {
+            "minecraft:block_face": "up"
+          },
+          "constants": {
+            "facing": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:ice_crystal",
+          "condition": {
+            "minecraft:block_face": "north"
+          },
+          "constants": {
+            "facing": "north",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:ice_crystal",
+          "condition": {
+            "minecraft:block_face": "south"
+          },
+          "constants": {
+            "facing": "south",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:ice_crystal",
+          "condition": {
+            "minecraft:block_face": "west"
+          },
+          "constants": {
+            "facing": "west",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:ice_crystal",
+          "condition": {
+            "minecraft:block_face": "east"
+          },
+          "constants": {
+            "facing": "east",
+            "waterlogged": "false"
+          }
+        }
+      ],
+      "minecraft:icicle": [
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "tip",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "tip",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "frustum",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "frustum",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "middle",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "middle",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "base",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "base",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "merge",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "tip_merge",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "tip",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "tip",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "frustum",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "frustum",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "middle",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "middle",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "base",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "base",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "0",
+            "dripstone_thickness": "merge",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "false",
+            "thickness": "tip_merge",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "tip",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "tip",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "frustum",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "frustum",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "middle",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "middle",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "base",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "base",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "merge",
+            "hanging": "0"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "tip_merge",
+            "vertical_direction": "up",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "tip",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "tip",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "frustum",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "frustum",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "middle",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "middle",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "base",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "base",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        },
+        {
+          "name": "minecraft:icicle",
+          "condition": {
+            "attached_bit": "1",
+            "dripstone_thickness": "merge",
+            "hanging": "1"
+          },
+          "constants": {
+            "attached": "true",
+            "thickness": "tip_merge",
+            "vertical_direction": "down",
+            "waterlogged": "false"
+          }
+        }
+      ]
+    }
+  }
+]
